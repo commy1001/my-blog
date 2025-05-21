@@ -1,0 +1,32 @@
+.navbar{
+    height:60px;
+   background-color: white;
+    border-bottom: 1px solid rgb(204, 203, 203);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .logArea{
+        font-size: 30px;
+        font-weight: bolder;
+        margin-right: 60px;
+    }
+    .LinkArea{
+        span{
+            font-size: 18px;
+            padding: 0 20px;
+            color: #515767;
+        }
+        .active{
+            color:#1e80ff;
+        }
+    }
+    .operationArea{
+        margin-left:150px;
+        button{
+            margin-right: 20px;
+        }
+    }
+
+
+    
+}
